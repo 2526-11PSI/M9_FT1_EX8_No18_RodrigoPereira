@@ -4,4 +4,6 @@
 
 Nome=input("insira o seu nome: ")
 
-ano=input(Nome,"em que ano nascheste? ")
+ano=int(input(Nome,"em que ano nascheste? "))
+
+subtração=ano-2026

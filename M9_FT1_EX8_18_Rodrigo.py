@@ -3,3 +3,5 @@
 #utilizador introduziu e a respetiva idade:
 
 Nome=input("insira o seu nome: ")
+
+ano=input(Nome,"em que ano nascheste? ")

@@ -7,3 +7,5 @@ Nome=input("insira o seu nome: ")
 ano=int(input(Nome,"em que ano nascheste? "))
 
 subtração=ano-2026
+
+print("nome",Nome,"idade",subtração)
